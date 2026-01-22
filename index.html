@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grand Opening</title>
+    <style>
+        /* --- 1. Reset and Base Styles --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            height: 100vh;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #050505;
+            background-image: radial-gradient(circle at center, #1a1a1a 0%, #000000 100%);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            overflow: hidden; /* Prevents scrollbars */
+        }
+
+        /* --- 2. The Main Container --- */
+        .intro-container {
+            text-align: center;
+            position: relative;
+            z-index: 10;
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        /* --- 3. Typography Styles --- */
+        .sub-text {
+            color: #888;
+            font-size: 1.2rem;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+
+        .main-title {
+            font-size: 5rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            margin-bottom: 40px;
+            
+            /* The Gold Gradient Text Effect */
+            background: linear-gradient(to right, #bf953f, #fcf6ba, #b38728, #fbf5b7, #aa771c);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            
+            /* Text Drop Shadow for depth */
+            text-shadow: 0px 0px 20px rgba(255, 215, 0, 0.3);
+        }
+
+        /* --- 4. The Magic Button --- */
+        .launch-btn {
+            display: inline-block;
+            text-decoration: none;
+            color: #fcf6ba; /* Gold text */
+            font-size: 1.5rem;
+            font-weight: bold;
+            padding: 20px 50px;
+            border: 2px solid #b38728;
+            border-radius: 50px;
+            letter-spacing: 2px;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            position: relative;
+            background: transparent;
+            text-transform: uppercase;
+            box-shadow: 0 0 15px rgba(179, 135, 40, 0.2);
+        }
+
+        /* Hover Effect: Button fills up and glows */
+        .launch-btn:hover {
+            background-color: #b38728;
+            color: #000;
+            box-shadow: 0 0 30px rgba(179, 135, 40, 0.8), 
+                        0 0 60px rgba(179, 135, 40, 0.4);
+            transform: scale(1.05) translateY(-3px);
+            cursor: pointer;
+        }
+
+        /* Active/Click Effect */
+        .launch-btn:active {
+            transform: scale(0.95);
+        }
+
+        /* --- 5. Background Particle/Star Animation (Pure CSS) --- */
+        .particle {
+            position: absolute;
+            border-radius: 50%;
+            background: white;
+            opacity: 0;
+            animation: float 5s infinite linear;
+            z-index: 1;
+        }
+
+        /* Generating a few random particles for atmosphere */
+        .p1 { width: 4px; height: 4px; top: 20%; left: 20%; animation-duration: 6s; animation-delay: 0s; }
+        .p2 { width: 2px; height: 2px; top: 60%; left: 80%; animation-duration: 8s; animation-delay: 1s; }
+        .p3 { width: 6px; height: 6px; top: 40%; left: 10%; animation-duration: 10s; animation-delay: 2s; }
+        .p4 { width: 3px; height: 3px; top: 80%; left: 40%; animation-duration: 7s; animation-delay: 0.5s; }
+
+        /* --- 6. Keyframe Animations --- */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes float {
+            0% { opacity: 0; transform: translateY(0); }
+            50% { opacity: 0.5; }
+            100% { opacity: 0; transform: translateY(-100px); }
+        }
+
+        /* Responsive Design f6or Mobile */
+        @media (max-width: 768px) {
+            .main-title { font-size: 3rem; }
+            .launch-btn { padding: 15px 30px; font-size: 1.2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="particle p1"></div>
+    <div class="particle p2"></div>
+    <div class="particle p3"></div>
+    <div class="particle p4"></div>
+
+    <div class="intro-container">
+        <p class="sub-text">The wait is over</p>
+        <h1 class="main-title">Grand Opening</h1>
+        
+        <a href="https://icpinaka2026.404host.live" class="launch-btn">Enter Experience</a>
+    </div>
+
+</body>
+</html> 
